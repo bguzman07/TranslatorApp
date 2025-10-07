@@ -1,0 +1,16 @@
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch05\TranslatorApp\TranslatorApp\bin\Debug\net7.0-windows\TranslatorApp.exe
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch05\TranslatorApp\TranslatorApp\bin\Debug\net7.0-windows\TranslatorApp.deps.json
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch05\TranslatorApp\TranslatorApp\bin\Debug\net7.0-windows\TranslatorApp.runtimeconfig.json
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch05\TranslatorApp\TranslatorApp\bin\Debug\net7.0-windows\TranslatorApp.dll
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch05\TranslatorApp\TranslatorApp\bin\Debug\net7.0-windows\TranslatorApp.pdb
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch05\TranslatorApp\TranslatorApp\obj\Debug\net7.0-windows\TranslatorApp.Form1.resources
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch05\TranslatorApp\TranslatorApp\obj\Debug\net7.0-windows\TranslatorApp.csproj.GenerateResource.cache
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch05\TranslatorApp\TranslatorApp\obj\Debug\net7.0-windows\TranslatorApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch05\TranslatorApp\TranslatorApp\obj\Debug\net7.0-windows\TranslatorApp.AssemblyInfoInputs.cache
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch05\TranslatorApp\TranslatorApp\obj\Debug\net7.0-windows\TranslatorApp.AssemblyInfo.cs
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch05\TranslatorApp\TranslatorApp\obj\Debug\net7.0-windows\TranslatorApp.csproj.CoreCompileInputs.cache
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch05\TranslatorApp\TranslatorApp\obj\Debug\net7.0-windows\TranslatorApp.dll
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch05\TranslatorApp\TranslatorApp\obj\Debug\net7.0-windows\refint\TranslatorApp.dll
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch05\TranslatorApp\TranslatorApp\obj\Debug\net7.0-windows\TranslatorApp.pdb
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch05\TranslatorApp\TranslatorApp\obj\Debug\net7.0-windows\TranslatorApp.genruntimeconfig.cache
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch05\TranslatorApp\TranslatorApp\obj\Debug\net7.0-windows\ref\TranslatorApp.dll
